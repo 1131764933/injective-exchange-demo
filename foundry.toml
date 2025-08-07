@@ -1,0 +1,17 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+solc = "/Users/yhb/solc-bin/solc-0.8.8"
+remappings = [
+  '@layerzerolabs/oft-evm/=lib/devtools/packages/oft-evm/',
+  '@layerzerolabs/oapp-evm/=lib/devtools/packages/oapp-evm/',
+  '@layerzerolabs/lz-evm-protocol-v2/=lib/layerzero-v2/packages/layerzero-v2/evm/protocol',
+  '@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/',
+]
+
+
+[rpc_endpoints]
+devnet = "https://devnet.json-rpc.injective.dev"
+testnet = "https://k8s.testnet.json-rpc.injective.network"
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
